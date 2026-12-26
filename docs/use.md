@@ -11,8 +11,8 @@ gzip once minified: `toast.js`, `toast.css`, `data.js` and `tokens.css` (the col
 - **Copy the files**, by hand or from an archive of that component alone: `node tools/pieces.mjs --zip <dir> <tag>` makes one
   for each, with the licence. Two archives unpacked in the same place share the files they have in common. From 0.2.0 each
   release carries them; 0.1.1 has one archive with everything.
-- **Several, as one stylesheet and one script**, in your colours and with no bundler: the [compose page](https://studiolo-app.github.io/components/compose/).
-- **With a bundler.** `npm install github:studiolo-app/components#<tag>` installs the repository at a tag (it is not on the npm
+- **Several, as one stylesheet and one script**, in your colours and with no bundler: the [compose page](https://corbelhq.github.io/components/compose/).
+- **With a bundler.** `npm install github:corbelhq/components#<tag>` installs the repository at a tag (it is not on the npm
   registry); only what is imported reaches the page. The short paths below need 0.2.0; at 0.1.1 they are `components/src/…`. "The calls" describes 0.3.0.
 
 ```js

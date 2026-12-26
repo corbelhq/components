@@ -10,11 +10,11 @@
   <a href="#make-it-yours"><strong>Make it yours</strong></a> •
   <a href="docs/benchmarks.md"><strong>Benchmarks</strong></a> •
   <a href="#documentation"><strong>Documentation</strong></a> •
-  <a href="https://github.com/studiolo-app/components/issues"><strong>Ask or report</strong></a>
+  <a href="https://github.com/corbelhq/components/issues"><strong>Ask or report</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/studiolo-app/components/releases/latest"><img src="https://img.shields.io/github/v/release/studiolo-app/components?label=release" alt="Latest release"></a>
+  <a href="https://github.com/corbelhq/components/releases/latest"><img src="https://img.shields.io/github/v/release/corbelhq/components?label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/dependencies-none-2e6b44" alt="Dependencies: none">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-blue" alt="Licence: MIT"></a>
 </p>
@@ -83,7 +83,7 @@ The library is young, and so far only its authors use it.
 
 ## Use it
 
-**By hand.** Take the archive of the component you want from the [latest release](https://github.com/studiolo-app/components/releases/latest),
+**By hand.** Take the archive of the component you want from the [latest release](https://github.com/corbelhq/components/releases/latest),
 for example `toast.zip`, and unpack it beside your page:
 
 ```html
@@ -100,7 +100,7 @@ for example `toast.zip`, and unpack it beside your page:
 **With a bundler.** Install a release from GitHub and import the files you use. The rest never reaches your page.
 
 ```bash
-npm install github:studiolo-app/components#0.3.0
+npm install github:corbelhq/components#0.3.0
 ```
 
 ```js
@@ -132,7 +132,7 @@ menu(document.querySelector('#more'), [{ label: 'Rename', onclick: rename }, { l
 
 ### Compose your own
 
-Want several, in your colours and without a bundler? **[Open the compose page](https://studiolo-app.github.io/components/compose/)**: the
+Want several, in your colours and without a bundler? **[Open the compose page](https://corbelhq.github.io/components/compose/)**: the
 components are there to be pressed, in four looks or in your own. Add the ones you like, or start from a ready set, and download one
 stylesheet and one script with only those inside.
 
@@ -195,7 +195,7 @@ static server and open `gallery/`.
 
 ## Getting involved
 
-🐛 **Found a bug, or have an idea?** [Open an issue](https://github.com/studiolo-app/components/issues). The browser, its version and a
+🐛 **Found a bug, or have an idea?** [Open an issue](https://github.com/corbelhq/components/issues). The browser, its version and a
 few lines of HTML help most.
 
 🧑‍💻 **Want to change something?** Read [the contract](docs/contract.md) first: it says what a component may and may not do, and how much it
@@ -217,7 +217,7 @@ npm run pieces         # the files and the weight of each component
 
 [MIT](LICENSE). Use it where you like, and keep the licence with the files.
 
-The components were born in [Studiolo](https://github.com/studiolo-app), a dashboard for any application, and do not need it.
+The components were born in [Studiolo](https://github.com/corbelhq), a dashboard for any application, and do not need it.
 
 ## Documentation
 

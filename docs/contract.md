@@ -26,7 +26,7 @@ The owner's four requirements, in this order of weight when they pull apart:
 ## What it is not
 
 - **Not a security boundary.** How the code of a third party's widget runs is a different question, open, kept in
-  Studiolo's [web frame page](https://github.com/studiolo-app/core/blob/main/docs/web-frame.md#open-how-the-code-of-a-third-partys-widget-runs). Nothing here
+  Studiolo's [web frame page](https://github.com/corbelhq/core/blob/main/docs/web-frame.md#open-how-the-code-of-a-third-partys-widget-runs). Nothing here
   assumes an answer. A component behaves the same wherever it is drawn.
 - **Not the shell.** The bar, the picker, the panels and the grid of a page are the frame's. This repository holds
   the leaf pieces the frame and an application's widgets are made of.

@@ -143,7 +143,7 @@ same markup without that layer takes about half the time. The others are drawn w
 
 - The libraries do not all do the same things. A heavier one may have what you need and we lack.
 - Where a library ships no CSS, its figure is the script alone, which favours it.
-- We chose the jobs and looked for the rivals, with `npm search` and by name. A lighter one may exist: [tell us](https://github.com/studiolo-app/components/issues)
+- We chose the jobs and looked for the rivals, with `npm search` and by name. A lighter one may exist: [tell us](https://github.com/corbelhq/components/issues)
   and it goes in the table.
 - Not measured: phones, slow computers, Safari, and the memory used.
 
