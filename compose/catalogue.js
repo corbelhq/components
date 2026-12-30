@@ -77,7 +77,7 @@ export const SETS = {
 
 /** Themes to start from, as what each changes: colours as a light and a dark one. */
 export const THEMES = {
-  Studiolo: {},
+  Base: {},
   Slate: { ground: ['#f3f5f8', '#0e131a'], surface: ['#ffffff', '#161d27'], raised: ['#e6ebf2', '#212b38'], ink: ['#17202b', '#e6ecf3'], muted: ['#55637a', '#98a7bb'], rule: ['#d5dce6', '#2b3747'],
     accent: ['#1f5fd0', '#8ab4ff'], 'on-accent': ['#ffffff', '#0b1a33'], attention: ['#b3261e', '#ffb4a9'], radius: 8, pad: 1, gap: .75 },
   Print: { ground: ['#ffffff', '#101010'], surface: ['#ffffff', '#101010'], raised: ['#f1f1f1', '#262626'], ink: ['#111111', '#f5f5f5'], muted: ['#555555', '#b0b0b0'], rule: ['#111111', '#f5f5f5'],

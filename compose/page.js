@@ -165,7 +165,7 @@ function show(look, moving) {
   for (const [el, from] of controls) from(el);
   if (!moving) keep(); // a browser counts the writes, and refuses them when a slider makes a hundred: it is kept when the hand leaves it
   if (look) dress();
-  const note = `Studiolo components ${version}: ${state.use.join(', ')}. MIT licence, Copyright (c) 2026 Studiolo, https://github.com/corbelhq/components/blob/main/LICENSE\n   To change it: ${address()}`;
+  const note = `Corbel components ${version}: ${state.use.join(', ')}. MIT licence, Copyright (c) 2026 Corbel, https://github.com/corbelhq/components/blob/main/LICENSE\n   To change it: ${address()}`;
   made = compose(sources, state.use, { theme: state.theme, note });
   at('count').textContent = state.use.length === 1 ? '1 piece' : `${state.use.length} pieces`;
   at('open-files').disabled = at('css').disabled = !state.use.length;

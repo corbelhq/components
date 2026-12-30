@@ -1,4 +1,7 @@
-<h1 align="center">Studiolo components</h1>
+<h1 align="center">
+  <img src="docs/images/corbel.svg" alt="" width="80"><br>
+  Corbel components
+</h1>
 
 <p align="center">
   <strong>Small interface pieces for any web page. Take one, or take them all.</strong>
@@ -50,7 +53,7 @@ A button, a text field, a dialog, tabs and a menu, taken one by one from each li
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/weight-five-dark.svg">
-    <img src="docs/images/weight-five-light.svg" alt="Studiolo 3.0 kB, daisyUI (CSS only) 6.0, Basecoat 8.6, Bootstrap 23.9, Material Web 41.0, Shoelace 50.1, Web Awesome 76.3">
+    <img src="docs/images/weight-five-light.svg" alt="Corbel 3.0 kB, daisyUI (CSS only) 6.0, Basecoat 8.6, Bootstrap 23.9, Material Web 41.0, Shoelace 50.1, Web Awesome 76.3">
   </picture>
 </p>
 
@@ -59,7 +62,7 @@ And each component beside libraries that do only that job, the lightest we found
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/weight-one-dark.svg">
-    <img src="docs/images/weight-one-light.svg" alt="Dialog: Studiolo 1.2 kB, a11y-dialog 1.7, micromodal 3.1. Toast: Studiolo 1.4, toastify-js 2.2, notyf 4.1. Tabs: Studiolo 1.4, u-tabs 2.7. Menu: Studiolo 1.7, details-menu-element 1.7, makeup-menu-button 5.5. Date: Studiolo 3.2, tiny-date-picker 4.7, pikaday 7.6, flatpickr 17.7">
+    <img src="docs/images/weight-one-light.svg" alt="Dialog: Corbel 1.2 kB, a11y-dialog 1.7, micromodal 3.1. Toast: Corbel 1.4, toastify-js 2.2, notyf 4.1. Tabs: Corbel 1.4, u-tabs 2.7. Menu: Corbel 1.7, details-menu-element 1.7, makeup-menu-button 5.5. Date: Corbel 3.2, tiny-date-picker 4.7, pikaday 7.6, flatpickr 17.7">
   </picture>
 </p>
 
@@ -217,7 +220,7 @@ npm run pieces         # the files and the weight of each component
 
 [MIT](LICENSE). Use it where you like, and keep the licence with the files.
 
-The components were born in [Studiolo](https://github.com/corbelhq), a dashboard for any application, and do not need it.
+The components were born in [Corbel](https://github.com/corbelhq), a dashboard for any application, and do not need it.
 
 ## Documentation
 

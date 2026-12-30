@@ -1,4 +1,4 @@
-# Studiolo components — TODO
+# Corbel components — TODO
 
 Only work whose outcome can be checked now. One outcome per entry, with `Done when`. A finished entry is deleted.
 

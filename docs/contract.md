@@ -9,9 +9,9 @@ Status: **a contract and a first set of seventeen components and five layout pri
 
 ## What this is for
 
-Studiolo and every application that uses it draw the same small set of interface pieces: a button, a field, a card, a
+Corbel and every application that uses it draw the same small set of interface pieces: a button, a field, a card, a
 tab strip. Written once in each screen they drift (the first consumer's frame wrote its card eight times, in four
-different ways), a theme does not reach all of them, and an application on Studiolo has to write them again. This
+different ways), a theme does not reach all of them, and an application on Corbel has to write them again. This
 repository holds them once.
 
 The owner's four requirements, in this order of weight when they pull apart:
@@ -26,11 +26,10 @@ The owner's four requirements, in this order of weight when they pull apart:
 ## What it is not
 
 - **Not a security boundary.** How the code of a third party's widget runs is a different question, open, kept in
-  Studiolo's [web frame page](https://github.com/corbelhq/core/blob/main/docs/web-frame.md#open-how-the-code-of-a-third-partys-widget-runs). Nothing here
-  assumes an answer. A component behaves the same wherever it is drawn.
+  Corbel's own pages. Nothing here assumes an answer. A component behaves the same wherever it is drawn.
 - **Not the shell.** The bar, the picker, the panels and the grid of a page are the frame's. This repository holds
   the leaf pieces the frame and an application's widgets are made of.
-- **Not charts, data widgets or icon sets.** A chart engine is a part installed apart (Studiolo's decision on the kit);
+- **Not charts, data widgets or icon sets.** A chart engine is a part installed apart (Corbel's decision on the kit);
   the kinds of widget read data and are the frame's.
 - **Not the words.** A component holds no text. Every string a person can read, including a close button's name, is
   given by the caller, so the component fits any language and any application.
@@ -338,7 +337,7 @@ page written as HTML.
   navlink draw in `Highlight` against the others' canvas; the plain mark keeps its underline and its weight of 700; a toast has a 1 px edge; the bars of a skeleton are grey; seen in a picture too.
   Without the chip's rule the pressed chip is `Canvas` and an unpressed one transparent on a canvas, the same on a screen (a first version of the check compared the two as
   different strings and let it pass). Not seen: Chrome or Safari with the mode on; outside the mode the rules match nothing.
-- Contrast is a property of a theme, not of a component, and the themes of an application are that application's (Studiolo's, for the first
+- Contrast is a property of a theme, not of a component, and the themes of an application are that application's (Corbel's, for the first
   consumer), so the library does not judge them. The library's own defaults, the light and the dark pair of each colour in `tokens.css`, were
   measured once by the WCAG formula (the relative luminance of the sRGB values, by a script, not by a tool of the standard): text on the grounds is 4.63:1 at the least (`muted` on
   `raised`, light) and `ink` on `ground` 13.0:1 light and 14.8:1 dark, over 4.5:1, WCAG's AA for text. No check keeps it so: a change of a default colour is measured by hand.

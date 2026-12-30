@@ -14,7 +14,7 @@ A button, a text field, a dialog, tabs and a menu, each taken the way the librar
 
 | Library | Bytes | |
 |---|---|---|
-| **Studiolo** | 3,041 | |
+| **Corbel** | 3,041 | |
 | daisyUI 5.8.3 | 6,018 | CSS only: the keys of the tabs and the menu are left to the page |
 | Basecoat 1.4.5 | 8,565 | Without one of its style packs |
 | Bootstrap 5.3.9 | 23,911 | |
@@ -34,17 +34,17 @@ has paid for those.
 
 | Job | Library | Bytes | |
 |---|---|---|---|
-| Dialog | **Studiolo** | 1,238 | |
+| Dialog | **Corbel** | 1,238 | |
 | | a11y-dialog 8.1.5 | 1,711 | No CSS in it: the look is yours to write |
 | | micromodal 0.7.0 | 3,098 | No CSS in it |
 | | sweetalert2 11.26.26 | 26,192 | Not in the chart. It does much more than a dialog |
-| Toast | **Studiolo** | 1,356 | |
+| Toast | **Corbel** | 1,356 | |
 | | toastify-js 1.12.0 | 2,237 | |
 | | notyf 3.10.0 | 4,132 | |
-| Tabs | **Studiolo** | 1,409 | |
+| Tabs | **Corbel** | 1,409 | |
 | | @u-elements/u-tabs 2.0.0 | 2,730 | No CSS in it |
 | | Shoelace 2.20.1, the tabs only | 22,308 | Not in the chart |
-| Menu | **Studiolo** | 1,677 | |
+| Menu | **Corbel** | 1,677 | |
 | | @github/details-menu-element 1.0.13 | 1,716 | No CSS in it |
 | | makeup-menu-button 0.5.0 | 5,484 | No CSS in it |
 
@@ -57,7 +57,7 @@ has paid for those.
 
 | Library | Bytes | | Library | Bytes |
 |---|---|---|---|---|
-| **Studiolo** | 3,178 | | vanillajs-datepicker 1.3.4 | 12,340 |
+| **Corbel** | 3,178 | | vanillajs-datepicker 1.3.4 | 12,340 |
 | tiny-date-picker 4.0.0-beta6 | 4,727 | | litepicker 2.0.12 | 14,262 |
 | @handsontable/pikaday 1.0.0 | 6,994 | | air-datepicker 3.6.0 | 17,519 |
 | pikaday 1.8.2 | 7,559 | | flatpickr 4.6.13 | 17,700 |
@@ -89,7 +89,7 @@ are far under the 16 ms of a frame on the screen.
 
 | Milliseconds | Month, Chromium | Month, Firefox | Opening, Chromium | Opening, Firefox | Making, Chromium | Making, Firefox |
 |---|---|---|---|---|---|---|
-| **Studiolo** | 0.86 | 0.65 | 1.48 | 1.63 | 0.12 | 0.10 |
+| **Corbel** | 0.86 | 0.65 | 1.48 | 1.63 | 0.12 | 0.10 |
 | vanillajs-datepicker | 0.49 | 0.48 | 1.41 | 1.84 | 0.60 | 0.82 |
 | flatpickr | 0.54 | 0.54 | 1.23 | 1.57 | 0.71 | 0.98 |
 | js-datepicker | 0.74 | 1.02 | 0.83 | 1.18 | 0.33 | 0.40 |
@@ -113,15 +113,15 @@ The time to show one, in milliseconds:
 
 | Job | Library | Chromium | Firefox |
 |---|---|---|---|
-| Dialog | **Studiolo** | 0.46 | 0.85 |
+| Dialog | **Corbel** | 0.46 | 0.85 |
 | | a11y-dialog | 0.27 | 0.45 |
 | | micromodal | 0.36 | 0.46 |
-| Toast | **Studiolo** | 0.25 | 0.51 |
+| Toast | **Corbel** | 0.25 | 0.51 |
 | | toastify-js | 0.23 | 0.46 |
 | | notyf | 0.41 | 0.35 |
-| Tabs, made with their three panels | **Studiolo** | 0.22 | 0.45 |
+| Tabs, made with their three panels | **Corbel** | 0.22 | 0.45 |
 | | @u-elements/u-tabs | 0.61 | 0.79 |
-| Menu of five items | **Studiolo** | 0.93 | 0.92 |
+| Menu of five items | **Corbel** | 0.93 | 0.92 |
 | | @github/details-menu-element | 0.26 | 0.30 |
 | | makeup-menu-button | 0.38 | 0.34 |
 

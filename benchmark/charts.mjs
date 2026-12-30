@@ -19,7 +19,7 @@ function draw(file, { title, label, groups }) {
       const from = y;
       for (const { name, value } of group.rows) {
         const mine = name === 'ours', length = Math.max(4, value / top * (WIDTH - NAMES - VALUE)), middle = y + ROW / 2, up = middle - BAR / 2;
-        body += `<text x="${NAMES - 12}" y="${middle + 4.5}" text-anchor="end" fill="${mine ? color.ink : color.muted}"${mine ? ' font-weight="600"' : ''}>${mine ? 'Studiolo' : safe(name)}</text>`
+        body += `<text x="${NAMES - 12}" y="${middle + 4.5}" text-anchor="end" fill="${mine ? color.ink : color.muted}"${mine ? ' font-weight="600"' : ''}>${mine ? 'Corbel' : safe(name)}</text>`
           + `<path d="M${NAMES} ${up}h${(length - 4).toFixed(1)}a4 4 0 0 1 4 4v${BAR - 8}a4 4 0 0 1-4 4h-${(length - 4).toFixed(1)}z" fill="${mine ? color.ours : color.other}"/>`
           + `<text x="${(NAMES + length + 8).toFixed(1)}" y="${middle + 4.5}" fill="${mine ? color.ink : color.muted}"${mine ? ' font-weight="600"' : ''}>${label(value)}</text>`;
         y += ROW;
@@ -42,4 +42,4 @@ for (const what of ['month', 'opening']) draw(`speed-${what}`, { title: what ===
   groups: Object.entries(speed.date).map(([name, list]) => ({ name, rows: Object.entries(list).map(([library, times]) => ({ name: library, value: times[what] })).sort((a, b) => a.value - b.value) })) });
 
 // the tables of the page, ready to paste
-for (const [job, list] of Object.entries(weight)) console.log(`\n${job}\n| Library | Bytes | |\n|---|---|---|\n${list.map(({ name, version, bytes, note = '' }) => `| ${name === 'ours' ? '**Studiolo**' : `${name} ${version}`} | ${bytes.toLocaleString('en')} | ${note} |`).join('\n')}`);
+for (const [job, list] of Object.entries(weight)) console.log(`\n${job}\n| Library | Bytes | |\n|---|---|---|\n${list.map(({ name, version, bytes, note = '' }) => `| ${name === 'ours' ? '**Corbel**' : `${name} ${version}`} | ${bytes.toLocaleString('en')} | ${note} |`).join('\n')}`);
