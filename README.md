@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
+  <a href="https://corbelhq.github.io/components/compose/"><strong>Try them live</strong></a> •
   <a href="#use-it"><strong>Use it</strong></a> •
-  <a href="#compose-your-own"><strong>Compose</strong></a> •
   <a href="#make-it-yours"><strong>Make it yours</strong></a> •
-  <a href="docs/benchmarks.md"><strong>Benchmarks</strong></a> •
+  <a href="#how-light"><strong>How light</strong></a> •
   <a href="#documentation"><strong>Documentation</strong></a> •
   <a href="https://github.com/corbelhq/components/issues"><strong>Ask or report</strong></a>
 </p>
@@ -38,40 +38,33 @@
 A component is one stylesheet and, when it does something, one small script. They are plain CSS and plain JavaScript: you can
 read them, copy them and change them.
 
-- **Lightweight.** What the browser already does is not written again. A dialog is the browser's `<dialog>`, a menu its
-  `popover`, a date its own date field, so the keyboard, the focus and the form come with them.
-- **Agnostic.** Nothing here knows a framework. The same two files serve a page written by hand, React, Vue or Svelte
-  ([how, and what was tried](docs/use.md)).
+- **Lightweight.** Taken alone, a component weighs from 0.5 to 3.2 kB, minified and compressed. What the browser already does is not
+  written again: a dialog is its `<dialog>`, a menu its `popover`, a date its own date field, so the keyboard and the focus come with them.
+- **Agnostic.** Nothing here knows a framework. The same two files serve a page written by hand, React, Vue or Svelte.
 - **Independent.** Every component works alone. There is no runtime to load first and nothing to build.
 - **Yours to restyle.** Colours, corners, lines and spacing are CSS variables. One theme reaches every component.
 - **Silent.** A component holds no words of its own, so it fits any language.
 
-## How light
+## What is in it
 
-A button, a text field, a dialog, tabs and a menu, taken one by one from each library, minified and compressed:
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/weight-five-dark.svg">
-    <img src="docs/images/weight-five-light.svg" alt="Corbel 3.0 kB, daisyUI (CSS only) 6.0, Basecoat 8.6, Bootstrap 23.9, Material Web 41.0, Shoelace 50.1, Web Awesome 76.3">
-  </picture>
-</p>
-
-And each component beside libraries that do only that job, the lightest we found among them:
+**[Try them live](https://corbelhq.github.io/components/compose/)**: press them, change the look, and take the ones you like.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/weight-one-dark.svg">
-    <img src="docs/images/weight-one-light.svg" alt="Dialog: Corbel 1.2 kB, a11y-dialog 1.7, micromodal 3.1. Toast: Corbel 1.4, toastify-js 2.2, notyf 4.1. Tabs: Corbel 1.4, u-tabs 2.7. Menu: Corbel 1.7, details-menu-element 1.7, makeup-menu-button 5.5. Date: Corbel 3.2, tiny-date-picker 4.7, pikaday 7.6, flatpickr 17.7">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/compose-dark.png">
+    <img src="docs/images/compose-light.png" alt="The compose page: the components as cards to press, each with its Add button, four looks to choose from, and at the bottom the pieces chosen, their weight and a button to get the files">
   </picture>
 </p>
 
-These are the figures of a page built for production. Files copied by hand keep their comments and weigh more: the toast is 2.6 kB.
+| | Components |
+|---|---|
+| **To click** | `button`, `link`, `navlink` for the links between pages with the current one marked, `tabs` that the arrow keys move through |
+| **Forms** | `field` for text, selects and text areas, `check` for tick boxes and radios, `choice` for a radio drawn as a card, `date` for one day or a period |
+| **Over the page** | `menu` under a button, or at the bottom of a phone (`sheet`), `dialog`, `toast` with Undo and, if you load them, a close button, a bar and nine places |
+| **On the page** | `card`, `chip` for a state or a filter, `avatar` for a person's initial, `eyebrow` for a small heading, `skeleton` while waiting, `empty` when there is nothing |
+| **Layout** | `layout`: a column, a line, a line that wraps, a grid, and a readable width for text |
 
-Light is not the same as fastest. Every component we timed shows in under 2 ms, and a screen draws every 16, but others are often quicker: our
-calendar is fourth of ten at turning a month in a Chromium browser and seventh at opening, and two menus open in a third of the time of ours.
-The larger libraries also do things these components do not. [Benchmarks](docs/benchmarks.md) has every figure, what it leaves
-out and how to repeat it.
+Each file begins with a comment that says how to write the component and what it accepts.
 
 ## Before you rely on it
 
@@ -86,8 +79,13 @@ The library is young, and so far only its authors use it.
 
 ## Use it
 
-**By hand.** Take the archive of the component you want from the [latest release](https://github.com/corbelhq/components/releases/latest),
-for example `toast.zip`, and unpack it beside your page:
+| You want | Do this |
+|---|---|
+| One component, in a page written by hand | Take its archive from the [latest release](https://github.com/corbelhq/components/releases/latest), for example `toast.zip`, and unpack it beside your page |
+| Several, in your colours, with nothing to build | Choose them on the [compose page](https://corbelhq.github.io/components/compose/): you get one stylesheet and one script |
+| Any of them, in a project with a bundler | `npm install github:corbelhq/components#0.3.0`, and import the files you use: the rest never reaches your page |
+
+**By hand:**
 
 ```html
 <link rel="stylesheet" href="components/tokens.css">
@@ -100,11 +98,7 @@ for example `toast.zip`, and unpack it beside your page:
 </script>
 ```
 
-**With a bundler.** Install a release from GitHub and import the files you use. The rest never reaches your page.
-
-```bash
-npm install github:corbelhq/components#0.3.0
-```
+**With a bundler:**
 
 ```js
 import 'components/tokens.css';
@@ -115,7 +109,14 @@ import { toast } from 'components/toast.js';
 > **With Vite, add one setting.** Its production build rewrites `light-dark()`, the CSS function our colours use, and the
 > components can lose them. [The line to add](docs/use.md#with-vite) keeps it as it is.
 
-**Every call is short**, and its options have a name ([all of them](docs/use.md#the-calls)). Editors suggest them, and TypeScript checks them:
+**Many components have no script at all.** Write the class and you are done:
+
+```html
+<button class="st-button" data-kind="primary">Save</button>
+<span class="st-chip" data-dot="positive">Open</span>
+```
+
+**The others are one short call**, whose options have a name. Editors suggest them, and TypeScript checks them:
 
 ```js
 dialog('It has four people in it.', {
@@ -126,29 +127,7 @@ dialog('It has four people in it.', {
 menu(document.querySelector('#more'), [{ label: 'Rename', onclick: rename }, { label: 'Help', href: '/help' }]);
 ```
 
-**Many components have no script at all.** Write the class and you are done:
-
-```html
-<button class="st-button" data-kind="primary">Save</button>
-<span class="st-chip" data-dot="positive">Open</span>
-```
-
-### Compose your own
-
-Want several, in your colours and without a bundler? **[Open the compose page](https://corbelhq.github.io/components/compose/)**: the
-components are there to be pressed, in four looks or in your own. Add the ones you like, or start from a ready set, and download one
-stylesheet and one script with only those inside.
-
-The address of the page holds your choice, and the head of both files repeats it: open it to change something later, or send it to someone.
-The page gives the components as they are on `main`, and works from a copy of this repository too, with any static server.
-
-### More than one
-
-Components share two files: `tokens.css`, the colours and sizes, and `data.js`, eight lines of code. Archives unpacked in the same
-folder share them, the browser loads each script once, and a bundler puts each in your page once.
-
-Without a bundler every file travels on its own, with its comments, and compresses less. A button, a field, a dialog, a toast, a menu and
-a date copied from here are 13 files and 13.0 kB. The compose page makes two files and 6.1 kB of them, a bundler 5.0 kB.
+[Use one component, in any framework](docs/use.md) has every call, and how it goes in React, Vue and Svelte.
 
 ## Make it yours
 
@@ -179,22 +158,20 @@ The same form four times. The markup never changes, only the variables do ([the 
 Not everything has a variable yet. The space inside a button or a field follows its text, not the theme: for that, write a rule of
 your own. The [list of variables](src/tokens.css) is one short file.
 
-## What is in it
+## How light
 
-| Component | What it is |
-|---|---|
-| button, link, navlink | Things to click, the current page marked |
-| field, check, choice | Text inputs, selects and text areas; tick boxes and radios; a radio drawn as a card |
-| date | The browser's date field with a calendar, for one day or a period |
-| dialog, menu | A window over the page; a menu under a button, or at the bottom of a phone (`sheet`) |
-| toast | A short message, with Undo, and more parts if you load them: a close button, a bar, nine places on the screen |
-| tabs | A row of tabs that the arrow keys move through |
-| card, eyebrow, chip, avatar | A box, its small heading, a label with a state, a person's initial |
-| skeleton, empty | What to show while waiting, and when there is nothing |
-| layout | A column, a line, a line that wraps, a grid, and a readable width for text |
+A button, a text field, a dialog, tabs and a menu, taken one by one from each library, minified and compressed:
 
-Each file begins with a comment that says how to write the component and what it accepts. To see them all, serve this folder with any
-static server and open `gallery/`.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/weight-five-dark.svg">
+    <img src="docs/images/weight-five-light.svg" alt="Corbel 3.0 kB, daisyUI (CSS only) 6.0, Basecoat 8.6, Bootstrap 23.9, Material Web 41.0, Shoelace 50.1, Web Awesome 76.3">
+  </picture>
+</p>
+
+Light is not the same as fastest. Every component we timed shows in under 2 ms, and a screen draws every 16, but others are often
+quicker, and the larger libraries also do things these components do not. [Benchmarks](docs/benchmarks.md) has every figure, each component
+beside libraries that do only that job, and how to repeat it.
 
 ## Getting involved
 

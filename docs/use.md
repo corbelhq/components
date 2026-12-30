@@ -44,6 +44,16 @@ The versions in the setting are those of MDN's compatibility table.
 `tokens.css` and `data.js` are the only files that components share. Import them as often as you like. **[measured]** with esbuild, Vite and
 webpack, a page with six components, five of them importing `tokens.css` again: the page gets it once, and `data.js` once.
 
+Without a bundler every file travels on its own, with its comments, and compresses less. A button, a field, a dialog, a toast, a menu and
+a date copied from here are 13 files and 13.0 kB; the compose page makes two files and 6.1 kB of them, a bundler 5.0 kB. The toast alone,
+copied by hand, is 2.6 kB.
+
+### The compose page
+
+The address of the [page](https://corbelhq.github.io/components/compose/) holds your choice, and the head of both files repeats it: open it to
+change something later, or send it to someone. The page gives the components as they are on `main`, and works from a copy of this repository
+too, with any static server.
+
 ## The calls
 
 What a call needs is its first arguments; everything else is an option with a name, and can be left out.
